@@ -568,6 +568,7 @@ static const struct file_operations poc_fops = {
 	.llseek = generic_file_llseek,
 };
 
+#ifdef CONFIG_DISPLAY_USE_INFO
 #define EPOCEFS_IMGIDX (100)
 enum {
 	EPOCEFS_NOENT = 1,		/* No such file or directory */
@@ -860,6 +861,7 @@ static int ss_dsi_poc_register_dpui(struct POC *poc)
 
 	return dpui_logging_register(&poc->dpui_notif, DPUI_TYPE_PANEL);
 }
+#endif	/* CONFIG_DISPLAY_USE_INFO */
 
 int ss_dsi_poc_init(struct samsung_display_driver_data *vdd)
 {
@@ -902,7 +904,9 @@ int ss_dsi_poc_init(struct samsung_display_driver_data *vdd)
 		return ret;
 	}
 
+#ifdef CONFIG_DISPLAY_USE_INFO
 	ss_dsi_poc_register_dpui(&vdd->poc_driver);
+#endif
 
 	LCD_INFO("--\n");
 	return ret;
