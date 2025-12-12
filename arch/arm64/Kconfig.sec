@@ -158,6 +158,34 @@ config SEC_GTAXLQLTE_USA_SPR
 	help
 	  This enables support for Samsung GTAXLQ LTE USA SPR device.
 
+config SEC_J2ESSLTE_PROJECT
+	depends on ARCH_MSM8937
+	default n
+	bool "Samsung J2ESSLTE Project"
+	help
+	  Support for Samsung J2ESSLTE Project.
+
+config MACH_J2ESSLTE_SWA_INS
+	depends on SEC_J2ESSLTE_PROJECT
+	default n
+	bool "Samsung J2ESSLTE SWA INS"
+	help
+	  Support for Samsung J2ESSLTE SWA INS device.
+
+config SEC_J2Y18LTE_PROJECT
+	depends on ARCH_MSM8937
+	default n
+	bool "Samsung J2Y18LTE Project"
+	help
+	  Support for Samsung J2Y18LTE Project
+
+config MACH_J2Y18LTE_MEA_OPEN
+	depends on SEC_J2Y18LTE_PROJECT
+	default n
+	bool "Samsung J2Y18LTE MEA OPEN"
+	help
+	  Support for Samsung J2Y18LTE MEA OPEN device.
+
 config SEC_J6PLTE_PROJECT
 	depends on ARCH_SDM450
 	default n
