@@ -1,3 +1,24 @@
+config SEC_MSM8953_PROJECT
+	depends on ARCH_MSM8953
+	default n
+	bool "Samsung MSM8953 Project"
+	help
+	  Support for Samsung MSM8953 Project
+
+config SEC_MSM8937_PROJECT
+  	depends on ARCH_MSM8937
+	default n
+	bool "Samsung MSM8937 Project"
+	help
+	  Support for Samsung MSM8937 Project
+
+config SEC_MSM8917_PROJECT
+  	depends on ARCH_MSM8917
+	default n
+	bool "Samsung MSM8917 Project"
+	help
+	  Support for Samsung MSM8917 Project
+
 config SEC_A6PLTE_PROJECT
 	depends on ARCH_SDM450
 	default n
