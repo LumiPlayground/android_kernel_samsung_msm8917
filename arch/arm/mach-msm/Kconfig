@@ -765,12 +765,6 @@ config MACH_ON5XFLTE_CHN_OPEN
         help
         Support for Samsung ON5XFLTE Chn Open device.
 
-config SEC_MSM895332LTE_CHN
-	bool "Enable Support for Samsung MSM8953(32bit) LTE CHN device."
-	depends on ARCH_MSM8953
-	help
-	  This enables support for Samsung MSM8953(32bit) LTE CHN device.
-
 endmenu
 endif
 

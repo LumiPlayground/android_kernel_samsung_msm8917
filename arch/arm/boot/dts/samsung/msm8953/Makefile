@@ -1,15 +1,3 @@
-# For 32-bit system
-dtb-$(CONFIG_SEC_MSM895332LTE_CHN) += msm8953-sec-msm8953lte_chn-r00.dtb \
-				msm8953-sec-msm8953lte_chn-r01.dtb \
-				msm8953-sec-msm8953lte_chn-r02.dtb \
-				msm8953-sec-msm8953lte_chn-r03.dtb 
-
-# For 64-bit system
-dtb-$(CONFIG_SEC_MSM8953LTE_CHN) += msm8953-sec-msm8953lte_chn-r00.dtb \
-				msm8953-sec-msm8953lte_chn-r01.dtb \
-				msm8953-sec-msm8953lte_chn-r02.dtb \
-				msm8953-sec-msm8953lte_chn-r03.dtb
-
 # For C7LTE_CHN
 ifeq ($(CONFIG_SEC_C7LTE_CHN_LDU),y)
 dtb-$(CONFIG_SEC_C7LTE_CHN_LDU) += msm8953-sec-c7lte_chn_ldu-r00.dtb \
