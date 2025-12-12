@@ -158,6 +158,13 @@ config SEC_GTAXLQLTE_USA_SPR
 	help
 	  This enables support for Samsung GTAXLQ LTE USA SPR device.
 
+config SEC_J6PLTE_PROJECT
+	depends on ARCH_SDM450
+	default n
+	bool "Samsung J6-Plus LTE Project"
+	help
+	  Support for Samsung J6-Plus LTE Project
+
 config MACH_J6PLTE_CIS_SER
 	depends on SEC_J6PLTE_PROJECT
 	default n
